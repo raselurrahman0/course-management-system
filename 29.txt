@@ -1,0 +1,328 @@
+মডিউল এসাইনমেন্ট
+
+Assignment on module 29
+
+সংক্ষিপ্ত বিবরণ
+
+🎯 Final Assignment: Course
+Management System (Mini LMS)
+
+🧩 Project Overview
+Build a Course Management System where instructors can create courses and
+
+students can enroll and track their learning progress.
+
+The system must be built using:
+
+● Backend: Django + Django REST Framework
+
+● Frontend: React
+
+● Authentication: JWT
+
+👥 User Roles
+1️⃣Student
+
+● Register & login
+
+● View courses
+
+● Enroll in course
+
+● View lessons
+
+● Track progress
+
+2️⃣Instructor
+
+● Create course
+
+● Add lessons
+
+● Manage own courses
+
+(Admin panel via Django admin is enough — no need for custom admin UI.)
+
+🔐 Core Features (Must Have)
+
+Authentication
+
+● User registration
+
+● User login (JWT)
+
+● Logout
+
+● Protected routes
+
+📚 Course Management
+
+Course Fields
+
+● Title
+
+● Description
+
+● Thumbnail image
+
+● Instructor
+
+● Created at
+
+Required Operations
+● Instructor can create course
+
+● Instructor can edit/delete own course
+
+● All users can view course list
+
+● Course details page
+
+🎬 Lesson Management
+Each course contains lessons.
+
+Lesson Fields
+
+● Course (FK)
+
+● Title
+
+● Video URL (YouTube/Vimeo link)
+
+● Duration (minutes)
+
+● Order/position
+
+Required Operations
+● Instructor can add lesson
+
+● Instructor can update lesson
+
+● Instructor can delete lesson
+
+● Lessons shown in order
+
+📝 Enrollment System
+
+Requirements
+● Student can enroll in a course
+
+● Prevent duplicate enrollment
+
+● Student can view enrolled courses
+
+● Enrollment date stored
+
+📊 Progress Tracking (Simple)
+Students can mark lessons as completed.
+
+Requirements
+● Mark lesson complete
+
+● Show progress percentage per course
+
+● Show completed lesson count
+
+✅ Keep it simple — no need for complex analytics.
+
+⚙️ Backend Requirements (Django +
+
+DRF)
+
+Minimum Models
+
+User
+
+Use Django default user model (extend if needed with role field).
+
+Course
+
+● title
+
+● description
+
+● thumbnail
+
+● instructor (FK User)
+
+● created_at
+
+Lesson
+
+● course (FK)
+
+● title
+
+● video_url
+
+● duration
+
+● order
+
+Enrollment
+
+● student (FK User)
+
+● course (FK)
+
+● enrolled_at
+
+(Unique constraint: student + course)
+
+LessonProgress
+
+● student
+
+● lesson
+
+● completed (boolean)
+
+API Requirements
+
+Auth APIs
+
+● Register
+
+● Login (JWT)
+
+Course APIs
+
+● Course list
+
+● Course detail
+
+● Create course (Instructor only)
+
+● Update course
+
+● Delete course
+
+Lesson APIs
+
+● List lessons by course
+
+● Create lesson (Instructor only)
+
+● Update lesson
+
+● Delete lesson
+
+Enrollment APIs
+
+● Enroll in course
+
+● My enrolled courses
+
+Progress APIs
+
+● Mark lesson complete
+
+● Get course progress
+
+Backend Rules
+
+● Use Django REST Framework
+
+● Use JWT authentication
+
+● Proper permissions
+
+● Use pagination for course list
+
+● Proper serializer validation
+
+● Clean model relationships
+
+● Proper error handling
+
+🎨 Frontend Requirements (React)
+Required Pages
+
+● Register page
+
+● Login page
+
+● Course list page
+
+● Course details page
+
+● My enrolled courses
+
+● Instructor course management page
+
+● Lesson viewer page
+
+Frontend Rules
+
+● Functional components
+
+● React hooks
+
+● Axios/fetch for API
+
+● Protected routes
+
+● Responsive design
+
+● Loading states
+
+● Form validation
+
+● Clean UI
+
+🌟 Bonus Features (Optional — Extra
+Marks)
+Students may implement:
+
+● 🔹 Course search & filter
+
+● 🔹 Course categories
+
+● 🔹 Progress bar UI
+
+● 🔹 Video player embed
+
+● 🔹 Certificate (simple PDF)
+
+● 🔹 Dark mode
+
+🚀 Submission Requirements
+Students must submit:
+
+● ✅ Public GitHub repository
+
+● ✅ Live frontend link
+
+● ✅ Live backend link
+
+● ✅ README including:
+
+○ Setup steps
+
+○ Features
+
+○ Tech stack
+
+● ✅ Demo video (2–5 minutes)
+
+See less
+
+এসাইনমেন্ট সাবমিশন গাইডলাইন
+
+Students must submit:
+
+● ✅ Public GitHub repository
+
+● ✅ Live frontend link
+
+● ✅ Live backend link
+
+● ✅ README including:
+
+○ Setup steps
+
+○ Features
+
+○ Tech stack
+
+● ✅ Demo video (2–5 minutes)
