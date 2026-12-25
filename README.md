@@ -26,5 +26,6 @@ Frontend (second terminal):
     npm run dev
 
 ## Live links
-- Frontend: (add)
-- Backend: (add)
+- Frontend: https://rasel-lms-frontend.onrender.com
+- Backend API: https://rasel-lms-api.onrender.com/api/courses/
+- Django admin: https://rasel-lms-api.onrender.com/admin/
